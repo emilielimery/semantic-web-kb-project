@@ -15,7 +15,10 @@ rag-lab (TP6)/
 ├── tp6_rag_kb.ipynb        # Main RAG notebook (instead of lab_rag_sparql_gen.py)
 └── README.md               # This file
 ```
-
+Structure du projet TP6:
+- Notebooks dans le dossier racine
+- Fichiers RDF/TTL et modèles dans le même dossier
+- Captures d'écran pour illustration
 ---
 
 ## Requirements
