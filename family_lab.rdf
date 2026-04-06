@@ -1,0 +1,1080 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.owl-ontologies.com/unnamed.owl#"
+     xml:base="http://www.owl-ontologies.com/unnamed.owl"
+     xmlns:j.0="http://protege.stanford.edu/plugins/owl/protege#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:xsp="http://www.owl-ontologies.com/2005/08/07/xsp.owl#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:family_lab="http://www.owl-ontologies.com/family_lab.owl#">
+    <owl:Ontology rdf:about="http://www.owl-ontologies.com/family_lab.owl">
+        <owl:imports rdf:resource="http://protege.stanford.edu/plugins/owl/protege"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://protege.stanford.edu/plugins/owl/protege#allowedParent -->
+
+    <owl:AnnotationProperty rdf:about="http://protege.stanford.edu/plugins/owl/protege#allowedParent"/>
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isBrotherOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isBrotherOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isChildOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isChildOf">
+        <owl:inverseOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isDaughterOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isDaughterOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isChildOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isFatherOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isFatherOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isMarriedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isMarriedWith">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <j.0:allowedParent rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isMotherOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isMotherOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isParentOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isParentOf">
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isSiblingOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isSisterOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isSisterOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#isSonOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#isSonOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isChildOf"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#age -->
+
+    <owl:DatatypeProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#age">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#name -->
+
+    <owl:DatatypeProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#name">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#nationality -->
+
+    <owl:DatatypeProperty rdf:about="http://www.owl-ontologies.com/family_lab.owl#nationality">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Brother -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Brother">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isBrotherOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Child -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Child">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isChildOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Daughter -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Daughter">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isDaughterOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+        <owl:disjointWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Son"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Father -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Father">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isFatherOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <owl:disjointWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Mother"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Female -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Female">
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+        <owl:disjointWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Grandfather -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Grandfather">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isFatherOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Parent"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <owl:disjointWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Grandmother"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Grandmother -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Grandmother">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isMotherOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Parent"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Grandparent -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Grandparent">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Parent"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Male -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Male">
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Mother -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Mother">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isMotherOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#OldPerson -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#OldPerson">
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Parent -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Parent">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Person -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Sibling -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Sibling">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Sister -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Sister">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSisterOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Son -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Son">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSonOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Uncle -->
+
+    <owl:Class rdf:about="http://www.owl-ontologies.com/family_lab.owl#Uncle">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isBrotherOf"/>
+                <owl:someValuesFrom rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Parent"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Alex -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Alex">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+        <family_lab:isMarriedWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Thomas"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">25</family_lab:age>
+        <family_lab:name>Alex</family_lab:name>
+        <rdfs:comment>Alex, 25, isMarriedWith Thomas</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Chloe -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Chloe">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+        <family_lab:isDaughterOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Marie"/>
+        <family_lab:isDaughterOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Peter"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</family_lab:age>
+        <family_lab:name>Chloe</family_lab:name>
+        <rdfs:comment>Chloe, 18, isDaughterOf Marie and Peter</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Claude -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Claude">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+        <family_lab:isDaughterOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Sylvie"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</family_lab:age>
+        <family_lab:name>Claude</family_lab:name>
+        <family_lab:nationality>French</family_lab:nationality>
+        <rdfs:comment>Claude, 5, isDaughterOf Sylvie, french</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#John -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#John">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">45</family_lab:age>
+        <family_lab:name>John</family_lab:name>
+        <family_lab:nationality>Italian</family_lab:nationality>
+        <rdfs:comment>John, 45, is italian</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Marie -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Marie">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">69</family_lab:age>
+        <family_lab:name>Marie</family_lab:name>
+        <family_lab:nationality>French</family_lab:nationality>
+        <rdfs:comment>Marie, 69, french</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Michael -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Michael">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Alex"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Thomas"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</family_lab:age>
+        <family_lab:name>Michael</family_lab:name>
+        <rdfs:comment>Michael, 5, isSonOf Thomas and Alex</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Paul -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Paul">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Peter"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">38</family_lab:age>
+        <family_lab:name>Paul</family_lab:name>
+        <rdfs:comment>Paul, 38 isSonOf Peter</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Pedro -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Pedro">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#John"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</family_lab:age>
+        <family_lab:name>Pedro</family_lab:name>
+        <rdfs:comment>Pedro, 10, isSonOf John</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Peter -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Peter">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:isMarriedWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Marie"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">70</family_lab:age>
+        <family_lab:nationality>French</family_lab:nationality>
+        <rdfs:comment>Peter, 70, isMarriedWith Marie. He is French</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Sylvie -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Sylvie">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+        <family_lab:isDaughterOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Marie"/>
+        <family_lab:isDaughterOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Peter"/>
+        <family_lab:isMarriedWith rdf:resource="http://www.owl-ontologies.com/family_lab.owl#John"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</family_lab:age>
+        <family_lab:name>Sylvie</family_lab:name>
+        <rdfs:comment>Sylvie isMarriedWith Johne.</rdfs:comment>
+        <rdfs:comment>Sylvie, 30, isDaughterOf Marie and Peter</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Thomas -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Thomas">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Peter"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">40</family_lab:age>
+        <family_lab:name>Thomas</family_lab:name>
+        <family_lab:nationality>French</family_lab:nationality>
+        <rdfs:comment>Thomas, 40, isSonOf Peter. He is French</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.owl-ontologies.com/family_lab.owl#Tom -->
+
+    <owl:NamedIndividual rdf:about="http://www.owl-ontologies.com/family_lab.owl#Tom">
+        <rdf:type rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Alex"/>
+        <family_lab:isSonOf rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Thomas"/>
+        <family_lab:age rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</family_lab:age>
+        <family_lab:name>Tom</family_lab:name>
+        <rdfs:comment>Tom, 10, isSonOf Thomas and Alex</rdfs:comment>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.owl-ontologies.com/unnamed.owl#x">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.owl-ontologies.com/unnamed.owl#y">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.owl-ontologies.com/unnamed.owl#p">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.owl-ontologies.com/unnamed.owl#a">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>2 Children of a same Parent are Siblings</rdfs:comment>
+        <rdfs:label>S1</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Child"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Child"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isChildOf"/>
+                                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#p"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isChildOf"/>
+                                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                                                <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#p"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>A Female GrandParent is a GrandMother</rdfs:comment>
+        <rdfs:label>S7</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Parent"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+                                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Grandmother"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>A Female Parent is a Mother</rdfs:comment>
+        <rdfs:label>S5</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isMotherOf"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>If a female is Sibling of a Person, she is its Sister</rdfs:comment>
+        <rdfs:label>S3</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Female"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSisterOf"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>A Male GrandParent is a GrandFather</rdfs:comment>
+        <rdfs:label>S6</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Parent"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+                                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Grandfather"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>A Male Parent is a Father</rdfs:comment>
+        <rdfs:label>S4</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isParentOf"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isFatherOf"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>If a male is Sibling of a Person, he is its Brother</rdfs:comment>
+        <rdfs:label>S2</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Male"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isSiblingOf"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#isBrotherOf"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#x"/>
+                        <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#y"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment>A person who is older than 60 years old is an &apos;oldPerson&apos;</rdfs:comment>
+        <rdfs:label>S8</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#Person"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#age"/>
+                                <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#p"/>
+                                <swrl:argument2 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#a"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThan"/>
+                                        <swrl:arguments>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:resource="http://www.owl-ontologies.com/unnamed.owl#a"/>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">60</rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </swrl:arguments>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.owl-ontologies.com/family_lab.owl#OldPerson"/>
+                        <swrl:argument1 rdf:resource="http://www.owl-ontologies.com/unnamed.owl#p"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

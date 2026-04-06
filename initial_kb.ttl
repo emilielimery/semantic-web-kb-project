@@ -1,0 +1,132 @@
+@prefix ex: <http://example.org/science#> .
+
+ex:AdaLovelace a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfLondon ;
+    ex:fieldOfWork ex:Mathematics ;
+    ex:wonAward ex:None .
+
+ex:AlanTuring a ex:Scientist ;
+    ex:affiliatedWith ex:CambridgeUniversity ;
+    ex:fieldOfWork ex:ComputerScience ;
+    ex:wonAward ex:SmithsPrize .
+
+ex:AlbertEinstein a ex:Scientist ;
+    ex:affiliatedWith ex:ETHZurich ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:NobelPrize .
+
+ex:AntoineLavoisier a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfParis ;
+    ex:fieldOfWork ex:Chemistry ;
+    ex:wonAward ex:None .
+
+ex:BarbaraMcClintock a ex:Scientist ;
+    ex:affiliatedWith ex:CornellUniversity ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:NobelPrize .
+
+ex:CharlesDarwin a ex:Scientist ;
+    ex:affiliatedWith ex:CambridgeUniversity ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:CopleyMedal .
+
+ex:ChienShiungWu a ex:Scientist ;
+    ex:affiliatedWith ex:ColumbiaUniversity ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:WolfPrize .
+
+ex:ClaudeShannon a ex:Scientist ;
+    ex:affiliatedWith ex:MIT ;
+    ex:fieldOfWork ex:Mathematics ;
+    ex:wonAward ex:KyotoPrize .
+
+ex:DorothyHodgkin a ex:Scientist ;
+    ex:affiliatedWith ex:OxfordUniversity ;
+    ex:fieldOfWork ex:Chemistry ;
+    ex:wonAward ex:NobelPrize .
+
+ex:EnricoFermi a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfRome ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:NobelPrize .
+
+ex:FrancisCrick a ex:Scientist ;
+    ex:affiliatedWith ex:CambridgeUniversity ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:NobelPrize .
+
+ex:GraceHopper a ex:Scientist ;
+    ex:affiliatedWith ex:YaleUniversity ;
+    ex:fieldOfWork ex:ComputerScience ;
+    ex:wonAward ex:PresidentialMedalOfFreedom .
+
+ex:GregorMendel a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfVienna ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:None .
+
+ex:JamesWatson a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfChicago ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:NobelPrize .
+
+ex:JohnVonNeumann a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfPrinceton ;
+    ex:fieldOfWork ex:Mathematics ;
+    ex:wonAward ex:EnricoFermiAward .
+
+ex:KatherineJohnson a ex:Scientist ;
+    ex:affiliatedWith ex:WestVirginiaUniversity ;
+    ex:fieldOfWork ex:Mathematics ;
+    ex:wonAward ex:PresidentialMedalOfFreedom .
+
+ex:LinusPauling a ex:Scientist ;
+    ex:affiliatedWith ex:OregonStateUniversity ;
+    ex:fieldOfWork ex:Chemistry ;
+    ex:wonAward ex:NobelPrize .
+
+ex:LouisPasteur a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfLille ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:LeeuwenhoekMedal .
+
+ex:MarieCurie a ex:Scientist ;
+    ex:affiliatedWith ex:UniversityOfParis ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:NobelPrize .
+
+ex:NielsBohr a ex:Scientist ;
+    ex:affiliatedWith ex:CopenhagenUniversity ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:NobelPrize .
+
+ex:NikolaTesla a ex:Scientist ;
+    ex:affiliatedWith ex:GrazUniversity ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:ElliottCressonMedal .
+
+ex:RachelCarson a ex:Scientist ;
+    ex:affiliatedWith ex:JohnsHopkinsUniversity ;
+    ex:fieldOfWork ex:Ecology ;
+    ex:wonAward ex:PresidentialMedalOfFreedom .
+
+ex:RichardFeynman a ex:Scientist ;
+    ex:affiliatedWith ex:Caltech ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:NobelPrize .
+
+ex:RosalindFranklin a ex:Scientist ;
+    ex:affiliatedWith ex:KingsCollegeLondon ;
+    ex:fieldOfWork ex:Biology ;
+    ex:wonAward ex:LouisaGrossHorwitzPrize .
+
+ex:StephenHawking a ex:Scientist ;
+    ex:affiliatedWith ex:CambridgeUniversity ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:WolfPrize .
+
+ex:WernerHeisenberg a ex:Scientist ;
+    ex:affiliatedWith ex:LeipzigUniversity ;
+    ex:fieldOfWork ex:Physics ;
+    ex:wonAward ex:NobelPrite .
+
